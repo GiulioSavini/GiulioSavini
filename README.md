@@ -80,6 +80,8 @@
   <br/>
   <a href="https://github.com/GiulioSavini/secret-rotator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GiulioSavini&repo=secret-rotator&bg_color=0D1117&title_color=E0202C&icon_color=E0202C&text_color=C9D1D9&border_color=30363D" /></a>
   <a href="https://github.com/GiulioSavini/vmware-tools-builder"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GiulioSavini&repo=vmware-tools-builder&bg_color=0D1117&title_color=E0202C&icon_color=E0202C&text_color=C9D1D9&border_color=30363D" /></a>
+  <br/>
+  <a href="https://github.com/GiulioSavini/ansible-playbooks"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GiulioSavini&repo=ansible-playbooks&bg_color=0D1117&title_color=E0202C&icon_color=E0202C&text_color=C9D1D9&border_color=30363D" /></a>
 </div>
 
 <br/>
