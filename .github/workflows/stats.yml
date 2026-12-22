@@ -1,0 +1,39 @@
+name: Generate stats cards
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: readme-tools/github-readme-stats-action@v2.1.1
+        with:
+          card: stats
+          options: username=GiulioSavini&show_icons=true&include_all_commits=true&bg_color=0D1117&title_color=E0202C&icon_color=E0202C&text_color=C9D1D9&border_color=30363D
+          path: assets/stats/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - uses: readme-tools/github-readme-stats-action@v2.1.1
+        with:
+          card: top-langs
+          options: username=GiulioSavini&layout=compact&langs_count=8&bg_color=0D1117&title_color=E0202C&text_color=C9D1D9&border_color=30363D
+          path: assets/stats/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats
+          git diff --cached --quiet || git commit -m "chore: refresh stats cards"
+          git push
